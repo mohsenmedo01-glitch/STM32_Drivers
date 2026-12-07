@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../Schedular/STM32_ITI_Scheduler"
+		},
+		{
+			"name": "STM32_ITI_HSwitch",
+			"path": "../Switch/STM32_ITI_HSwitch"
+		},
+		{
+			"name": "STM32_ITI_LCD",
+			"path": "../LCD/STM32_ITI_LCD"
+		},
+		{
+			"name": "COTS",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
